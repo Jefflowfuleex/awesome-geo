@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Discussions
-    url: https://github.com/luka2chat/awesome-geo/discussions
-    about: Ask questions and discuss GEO topics with the community
+  - name: Contributing to Awesome GEO
+    url: https://github.com/Jefflowfuleex/awesome-geo/blob/main/contributing.md
+    about: Learn how to propose a resource or correction in a pull request.
   - name: GEO Research Paper
     url: https://arxiv.org/abs/2311.09735
     about: Read the original GEO research paper from Princeton University

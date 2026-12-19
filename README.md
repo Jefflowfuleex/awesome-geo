@@ -6,6 +6,18 @@
   <a href="README.md">English</a> | <a href="README_CN.md">中文</a>
 </p>
 
+## Where to start
+
+| Your question | Reading path |
+| --- | --- |
+| What does the evidence show? | Start with [research papers](#research-papers), then compare the methods and results with [case studies](#case-studies). |
+| Is my page ready to publish? | Check [content and sources](#pre-publishing-check), then review [crawler access](#ai-crawler-configuration). |
+| How can I track citations? | Choose a [metric](#key-metrics), then check what [platform reports](#official-measurement-tools) can measure. |
+
+We look for relevant, maintained resources with working links and clear descriptions. A listing carries no endorsement. Check the original source for the scope and limits of any reported result.
+
+[Propose a resource](https://github.com/Jefflowfuleex/awesome-geo/edit/main/README.md) · Add an entry at the end of its section and open a pull request. Use the [submission checklist](.github/ISSUE_TEMPLATE/resource_submission.md) to check for duplicates, explain the value and disclose any affiliation.
+
 ## Contents
 
 - [Learning Resources](#learning-resources)

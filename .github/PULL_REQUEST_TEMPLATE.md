@@ -21,13 +21,14 @@
 
 ## Checklist
 
-- [ ] I have read the [Contributing Guidelines](CONTRIBUTING.md)
+- [ ] I have read the [Contributing Guidelines](https://github.com/Jefflowfuleex/awesome-geo/blob/main/contributing.md)
 - [ ] My changes follow the existing format and style
 - [ ] All links I've added are working
 - [ ] I have checked for duplicate entries
 - [ ] Resources are placed in the correct category
-- [ ] Resources are sorted alphabetically within their category
-- [ ] I have added descriptions for new resources
+- [ ] I added new resources at the end of the relevant section
+- [ ] I have added concise, objective descriptions for new resources
+- [ ] I have disclosed any affiliation with the resources I am proposing
 - [ ] My commit messages are clear and descriptive
 
 ## Additional Notes
