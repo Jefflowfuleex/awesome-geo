@@ -14,7 +14,7 @@ A clear and concise description of what the bug is.
 
 - [ ] README.md
 - [ ] README_CN.md
-- [ ] CONTRIBUTING.md
+- [ ] contributing.md
 - [ ] Other: 
 
 **Section/Line**: 
